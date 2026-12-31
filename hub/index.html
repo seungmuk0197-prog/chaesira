@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>오디션 · 공모 허브</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src https: data:">
+<link rel="stylesheet" href="style.css">
+<style>.kc{cursor:default;overflow-wrap:anywhere}.col{min-width:0}td.r,th.r{text-align:right}
+@media(max-width:600px){.sub{column-gap:18px;row-gap:0}.kanban{grid-template-columns:minmax(0,1fr)}.col{min-height:0}#picked{padding:12px 0;border:0;background:none;box-shadow:none}.kpi{grid-template-columns:1fr 1fr;gap:10px}.kpi .card{padding:12px}td,th{padding:8px 4px}}</style>
+</head><body>
+<header><h1>오디션 · 공모 허브</h1><div class="util" style="margin-left:auto"><button id="thm" class="ghost" title="밝게/어둡게">🌓</button><button id="lock" class="ghost" hidden>🔒 잠그기</button></div></header>
+<main id="m">
+  <form id="gate" class="card" style="max-width:340px;margin:48px auto;text-align:center">
+    <h3 style="margin-top:0">비밀번호 6자리</h3>
+    <input id="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="6" pattern="[0-9]{6}" required aria-label="비밀번호 6자리" style="width:100%;text-align:center;font-size:24px;letter-spacing:.4em">
+    <button class="p" style="width:100%;margin-top:10px">열기</button>
+    <p id="msg" class="mut" role="status"></p>
+  </form>
+</main>
+<script src="hub.js"></script>
+</body></html>
